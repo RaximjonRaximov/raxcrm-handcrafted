@@ -35,6 +35,7 @@ export const authConfig: NextAuthConfig = {
       },
     }),
   ],
+  trustHost: true,
   session: { strategy: 'jwt' as const, maxAge: 60 * 60 * 24 },
   pages: { signIn: '/login' },
   callbacks: {
